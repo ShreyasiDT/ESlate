@@ -20,7 +20,7 @@ export const Items = ({ id, name, imageUrl }: ItemProps) => {
   };
   return (
     <div className="aspect-square relative">
-      <Hint label={name} align="start" sideOffset={18} side="right">
+      <Hint label={name} align="start" sideOffset={12} side="right">
         <Image
           src={imageUrl}
           onClick={onClick}
