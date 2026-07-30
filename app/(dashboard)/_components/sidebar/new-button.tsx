@@ -22,7 +22,7 @@ export const NewButton = () => {
             label="create organization"
             side="right"
             align="start"
-            sideOffset={18}
+            sideOffset={12}
           >
             <button className="bg-white/25 h-full w-full rounded-md flex items-center justify-center opacity-60 hover:opacity-100 transition">
               <Plus className="text-white" />
