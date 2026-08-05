@@ -1,3 +1,4 @@
+//this is the invite members button present on navbar
 "use client";
 
 import { Plus, XIcon } from "lucide-react";
